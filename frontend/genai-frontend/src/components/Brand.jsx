@@ -21,3 +21,4 @@ function Brand() {
     </Link>
   )
 }
+export default Brand;
